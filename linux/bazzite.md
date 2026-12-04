@@ -251,6 +251,12 @@ ujust toggle-ssh enable
 ujust toggle-wol enable
 ```
 
+#### snapshot usage
+
+```shell
+sudo find .snapshots/ -maxdepth 1 -mindepth 1 -print0 | sudo xargs -0 btrfs filesystem du -s --gbytes --si
+```
+
 ### Homebrew
 
 [Homebrew](https://docs.bazzite.gg/Installing_and_Managing_Software/Homebrew/) - Install applications intended to run inside of the terminal (CLI/TUI).
