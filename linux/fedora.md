@@ -18,3 +18,9 @@ echo 'ip_tables' | sudo tee  /etc/modules-load.d/ip_tables.conf
 echo 'net.ipv4.ip_unprivileged_port_start=80' | sudo tee /etc/sysctl.d/80-container.conf
 sudo sysctl -f /etc/sysctl.d/80-container.conf 
 ```
+
+## Podman
+
+Need to figure out how to get from docker compose with bind mounts to quadlets and systemd files
+
+```
